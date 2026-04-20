@@ -1,0 +1,49 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+
+
+div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.margin {
+    width: 600px;
+    height: 300px;
+    border: 2px dashed gray;
+}
+
+.border {
+    width: 90%;
+    height: 70%;
+    background-color: green;
+}
+
+.padding {
+    width: 90%;
+    height: 70%;
+    background-color: white;
+}
+
+.content {
+    width: 90%;
+    height: 60%;
+    border: 1px dashed gray;
+    background-color: white;
+}
+
+
+span {
+    position: absolute;
+    top: 5px;
+}
